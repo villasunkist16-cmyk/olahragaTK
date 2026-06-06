@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Bola digunakan untuk?",
+    "options": ["Tidur", "Bermain", "Makan"],
+    "answer": "Bermain"
+  },
+  {
+    "question": "Bermain sepak bola menggunakan?",
+    "options": ["Tangan", "Kepala", "Kaki"],
+    "answer": "Kaki"
+  },
+  {
+    "question": "Sebelum olahraga kita harus?",
+    "options": ["Pemanasan", "Tidur", "Makan permen"],
+    "answer": "Pemanasan"
+  },
+  {
+    "question": "Setelah olahraga tubuh menjadi?",
+    "options": ["Kotor", "Sehat", "Sakit"],
+    "answer": "Sehat"
+  },
+  {
+    "question": "Alat yang digunakan dalam sepak bola adalah?",
+    "options": ["Buku", "Bola", "Pensil"],
+    "answer": "Bola"
+  },
+  {
+    "question": "Olahraga yang dilakukan di kolam adalah?",
+    "options": ["Senam", "Lari", "Renang"],
+    "answer": "Renang"
+  },
+  {
+    "question": "Saat berenang kita berada di?",
+    "options": ["Jalan", "Air", "Kelas"],
+    "answer": "Air"
+  },
+  {
+    "question": "Lari membuat kaki menjadi?",
+    "options": ["Diam", "Tidur", "Bergerak"],
+    "answer": "Bergerak"
+  },
+  {
+    "question": "Senam dilakukan dengan?",
+    "options": ["Duduk terus", "Bergerak", "Tidur"],
+    "answer": "Bergerak"
+  },
+  {
+    "question": "Bermain bola bersama teman terasa?",
+    "options": ["Menyenangkan", "Menakutkan", "Membosankan"],
+    "answer": "Menyenangkan"
+  },
+  {
+    "question": "Untuk minum saat olahraga kita membutuhkan?",
+    "options": ["Kertas", "Air minum", "Batu"],
+    "answer": "Air minum"
+  },
+  {
+    "question": "Saat olahraga kita memakai?",
+    "options": ["Jas hujan", "Piyama", "Seragam olahraga"],
+    "answer": "Seragam olahraga"
+  },
+  {
+    "question": "Olahraga membuat tubuh menjadi?",
+    "options": ["Lemah", "Kuat", "Malas"],
+    "answer": "Kuat"
+  },
+  {
+    "question": "Kita berlari menggunakan?",
+    "options": ["Hidung", "Kaki", "Telinga"],
+    "answer": "Kaki"
+  },
+  {
+    "question": "Saat menang lomba kita merasa?",
+    "options": ["Marah", "Senang", "Sedih"],
+    "answer": "Senang"
+  },
+  {
+    "question": "Saat bermain harus?",
+    "options": ["Curang", "Bertengkar", "Sportif"],
+    "answer": "Sportif"
+  },
+  {
+    "question": "Bola basket dipantulkan dengan?",
+    "options": ["Kepala", "Tangan", "Kaki"],
+    "answer": "Tangan"
+  },
+  {
+    "question": "Lapangan sepak bola digunakan untuk?",
+    "options": ["Belajar menulis", "Bermain sepak bola", "Memasak"],
+    "answer": "Bermain sepak bola"
+  },
+  {
+    "question": "Saat senam kita mengikuti?",
+    "options": ["Mimpi", "Cerita", "Gerakan"],
+    "answer": "Gerakan"
+  },
+  {
+    "question": "Renang termasuk olahraga di?",
+    "options": ["Hutan", "Gunung", "Air"],
+    "answer": "Air"
+  },
+  {
+    "question": "Setelah olahraga kita sebaiknya?",
+    "options": ["Bermain api", "Tidur di jalan", "Minum air putih"],
+    "answer": "Minum air putih"
+  },
+  {
+    "question": "Lomba lari dilakukan dengan?",
+    "options": ["Berlari", "Duduk", "Melompat"],
+    "answer": "Berlari"
+  },
+  {
+    "question": "Melompat menggunakan?",
+    "options": ["Tangan", "Rambut", "Kaki"],
+    "answer": "Kaki"
+  },
+  {
+    "question": "Saat bermain kita harus menjaga?",
+    "options": ["Keributan", "Keselamatan", "Kemarahan"],
+    "answer": "Keselamatan"
+  },
+  {
+    "question": "Bermain bersama teman harus?",
+    "options": ["Curang", "Rukun", "Jahil"],
+    "answer": "Rukun"
+  },
+  {
+    "question": "Bola basket berbentuk?",
+    "options": ["Segitiga", "Bulat", "Kotak"],
+    "answer": "Bulat"
+  },
+  {
+    "question": "Bulu tangkis dimainkan menggunakan?",
+    "options": ["Sendok", "Penggaris", "Raket"],
+    "answer": "Raket"
+  },
+  {
+    "question": "Kok digunakan dalam olahraga?",
+    "options": ["Renang", "Bulu tangkis", "Lari"],
+    "answer": "Bulu tangkis"
+  },
+  {
+    "question": "Saat olahraga kita tidak boleh?",
+    "options": ["Pemanasan", "Mendorong teman", "Berbaris"],
+    "answer": "Mendorong teman"
+  },
+  {
+    "question": "Senam membuat tubuh menjadi?",
+    "options": ["Lentur", "Kaku", "Lemah"],
+    "answer": "Lentur"
+  },
+  {
+    "question": "Lari pagi baik untuk?",
+    "options": ["Kesedihan", "Kesehatan", "Kemalasan"],
+    "answer": "Kesehatan"
+  },
+  {
+    "question": "Pemain sepak bola menendang bola dengan?",
+    "options": ["Bahu", "Tangan", "Kaki"],
+    "answer": "Kaki"
+  },
+  {
+    "question": "Saat bermain kita harus mengikuti?",
+    "options": ["Aturan", "Kemauan sendiri", "Kemarahan"],
+    "answer": "Aturan"
+  },
+  {
+    "question": "Helm dipakai saat bersepeda untuk?",
+    "options": ["Bermain", "Keselamatan", "Tidur"],
+    "answer": "Keselamatan"
+  },
+  {
+    "question": "Bersepeda menggunakan?",
+    "options": ["Mobil", "Perahu", "Sepeda"],
+    "answer": "Sepeda"
+  },
+  {
+    "question": "Saat olahraga kita menggerakkan?",
+    "options": ["Meja", "Tubuh", "Buku"],
+    "answer": "Tubuh"
+  },
+  {
+    "question": "Melompat tali menggunakan?",
+    "options": ["Bola", "Buku", "Tali"],
+    "answer": "Tali"
+  },
+  {
+    "question": "Olahraga membuat tubuh menjadi?",
+    "options": ["Lemas", "Bugar", "Lesu"],
+    "answer": "Bugar"
+  },
+  {
+    "question": "Bermain estafet dilakukan secara?",
+    "options": ["Sendiri", "Bergantian", "Tidur"],
+    "answer": "Bergantian"
+  },
+  {
+    "question": "Saat bermain kita harus saling?",
+    "options": ["Bertengkar", "Menghargai", "Mengejek"],
+    "answer": "Menghargai"
+  },
+  {
+    "question": "Lomba tarik tambang menggunakan?",
+    "options": ["Kertas", "Tali", "Pensil"],
+    "answer": "Tali"
+  },
+  {
+    "question": "Renang membuat tubuh menjadi?",
+    "options": ["Kotor", "Malas", "Sehat"],
+    "answer": "Sehat"
+  },
+  {
+    "question": "Saat olahraga sebaiknya memakai sepatu?",
+    "options": ["Rumah", "Tidur", "Olahraga"],
+    "answer": "Olahraga"
+  },
+  {
+    "question": "Jika teman jatuh kita harus?",
+    "options": ["Menertawakan", "Menolong", "Membiarkan"],
+    "answer": "Menolong"
+  },
+  {
+    "question": "Olahraga dilakukan agar tubuh?",
+    "options": ["Lemah", "Sakit", "Sehat"],
+    "answer": "Sehat"
+  },
+  {
+    "question": "Setelah olahraga kita boleh?",
+    "options": ["Bertengkar", "Istirahat", "Menangis"],
+    "answer": "Istirahat"
+  },
+  {
+    "question": "Sepak bola dimainkan oleh?",
+    "options": ["Bayi", "Tim", "Satu orang saja"],
+    "answer": "Tim"
+  },
+  {
+    "question": "Saat olahraga kita harus?",
+    "options": ["Semangat", "Malas", "Mengantuk"],
+    "answer": "Semangat"
+  },
+  {
+    "question": "Berjalan dan berlari termasuk kegiatan?",
+    "options": ["Makan", "Olahraga", "Tidur"],
+    "answer": "Olahraga"
+  },
+  {
+    "question": "Anak yang rajin olahraga akan menjadi?",
+    "options": ["Sakit-sakitan", "Sehat dan kuat", "Lemah"],
+    "answer": "Sehat dan kuat"
+  }
+]
